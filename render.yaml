@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: ten-mern-crm-api
+    runtime: node
+    rootDir: server
+    buildCommand: npm install
+    plan: free
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 10000
+      - key: MONGO_URI
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true
+      - key: CLIENT_URL
+        sync: false

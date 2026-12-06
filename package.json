@@ -1,0 +1,14 @@
+{
+  "name": "mern-stack-intern",
+  "version": "1.0.0",
+  "description": "Full-stack MERN application",
+  "private": true,
+  "scripts": {
+    "client": "npm run dev --prefix client",
+    "server": "npm run dev --prefix server",
+    "dev": "concurrently \"npm run server\" \"npm run client\""
+  },
+  "devDependencies": {
+    "concurrently": "^10.0.7"
+  }
+}
